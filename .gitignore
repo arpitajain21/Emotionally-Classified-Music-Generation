@@ -4,3 +4,5 @@ DEAM/
 *.npz
 .ipynb_checkpoints/
 __pycache__/
+EMOPIA_1.0/
+rebuilt.mid
